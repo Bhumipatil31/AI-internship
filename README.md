@@ -61,6 +61,62 @@ Practice_Notebooks/
 - JSON
 - Linux / WSL
 
+WSL & Git Setup Learnings
+---
+
+## 🐧 WSL, Ubuntu & Git Setup – Key Learnings
+
+### 🔹 Why WSL is Needed
+- Linux tools are required for modern Data Science workflows
+- Tools like Docker, Podman, uv, and many CLI utilities work better on Linux
+- WSL allows running Ubuntu inside Windows efficiently
+
+### 🔹 WSL vs VirtualBox
+- VirtualBox → GUI but slow and resource-heavy
+- WSL → Lightweight, faster, better performance
+- Recommended for development
+
+### 🔹 Installation Steps Learned
+- Enable Windows features:
+  - Virtual Machine Platform
+  - Windows Hypervisor Platform
+  - Windows Subsystem for Linux
+- Set WSL2 as default:
+  wsl --set-default-version 2
+- Install Ubuntu 24.04:
+  wsl --install Ubuntu
+
+### 🔹 Linux Terminal Basics
+- Navigating using terminal commands
+- Creating folders and files
+- Understanding Linux file structure
+- Using commands like:
+  - ls
+  - cd
+  - mkdir
+  - sudo
+
+### 🔹 System Setup
+- Updating Ubuntu:
+  sudo apt update && sudo apt upgrade
+- Managing distributions:
+  - wsl --list --verbose
+  - wsl --unregister
+
+### 🔹 Git & GitHub Concepts
+- Git for version control
+- Tracking code changes
+- Connecting local projects to GitHub
+- Basic workflow:
+  add → commit → push
+
+### 🔹 Personal Takeaways
+This session helped me:
+- Understand Linux environment usage
+- Work confidently with terminals
+- Set up WSL for development
+- Use Git and GitHub professionally
+- Prepare my system for upcoming projects and deployments
 
 
 ## 🔗 Author
